@@ -175,7 +175,7 @@
       .filter(function (r) { return r.name.toLowerCase() !== SELF_REPO; })
       .map(function (r) {
         var site = (r.homepage || '').trim();
-        if (!site && r.has_pages) site = 'https://' + GH_USER.toLowerCase() + '.github.io/' + r.name + '/';
+        if (!site && r.has_pages) site = 'https://www.matteo-filippini.it/' + r.name + '/';
         return {
           name: r.name,
           description: r.description || '',
