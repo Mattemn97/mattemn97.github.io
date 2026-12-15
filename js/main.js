@@ -164,7 +164,7 @@
   }
   var years = Math.floor((Date.now() - CAREER_START) / (365.25 * 24 * 3600 * 1000));
   setStat('years', years);
-  setStat('hack', 4);
+  setStat('gare', 4);
 
   /* ---------------- Dati GitHub ---------------- */
   var repos = null;

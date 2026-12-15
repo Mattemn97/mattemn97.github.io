@@ -334,14 +334,14 @@ a.card:hover { text-decoration: none; }
 .lang-bar-row .n { text-align: right; color: var(--muted); font-family: var(--font-mono); }
 
 /* ---------- Hackathon ---------- */
-.hack { overflow: hidden; }
-.hack:hover { transform: translateY(-4px); }
-.hack-year {
+.gara { overflow: hidden; }
+.gara:hover { transform: translateY(-4px); }
+.gara-anno {
   position: absolute; right: -.2rem; bottom: -1.4rem; font-family: var(--font-display); font-weight: 700;
   font-size: 5.5rem; line-height: 1; color: var(--primary); opacity: .08; pointer-events: none;
 }
 .go { display: inline-flex; gap: .4rem; align-items: center; color: var(--primary); font-weight: 600; font-size: .9rem; }
-.hack:hover .go i { transform: translateX(4px); }
+.gara:hover .go i { transform: translateX(4px); }
 .go i { transition: transform .2s; }
 
 /* ---------- Progetti ---------- */
