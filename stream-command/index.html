@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stream Command · La chat gioca, tu comandi</title>
+  <meta name="description" content="Stream Command: party game per le dirette Twitch. La chat muove un unico grande robot scrivendo comandi. Di Matteo Filippini.">
+  <meta property="og:title" content="Stream Command · La chat gioca, tu comandi">
+  <meta property="og:description" content="Party game incrementale per le dirette: la chat muove un unico grande robot.">
+  <meta property="og:image" content="https://matteo-filippini.it/stream-command/img/storia-voto.jpg">
+  <link rel="canonical" href="https://matteo-filippini.it/stream-command/">
+  <meta name="theme-color" content="#0f1222">
+  <style>
+    :root { --bg:#0f1222; --card:#181c33; --text:#e8e9f3; --muted:#a3a7c2; --accent:#7c5cff; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    a { color:var(--accent); }
+    header, main, footer { max-width:960px; margin:0 auto; padding:24px; }
+    header a.home { color:var(--muted); text-decoration:none; font-weight:600; }
+    h1 { font-size:clamp(2rem, 6vw, 3.2rem); margin:.4em 0 .1em; }
+    .tag { color:var(--muted); font-size:1.2rem; margin:0 0 1.5em; }
+    .cta { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:2em; }
+    .btn { display:inline-block; padding:12px 20px; border-radius:10px; font-weight:600; text-decoration:none; }
+    .btn.primary { background:var(--accent); color:#fff; }
+    .btn.ghost { border:1px solid #3a3f63; color:var(--text); }
+    .shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px; }
+    .shots img { width:100%; border-radius:10px; display:block; }
+    ul.feat { padding:0; list-style:none; display:grid; gap:12px; }
+    ul.feat li { background:var(--card); border-radius:10px; padding:14px 18px; }
+    .status { background:var(--card); border-left:4px solid var(--accent); padding:14px 18px; border-radius:6px; }
+    footer { color:var(--muted); font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <header><a class="home" href="/">&larr; Matteo Filippini</a></header>
+  <main>
+    <h1>Stream Command</h1>
+    <p class="tag">La chat gioca, tu comandi. Un party game per le dirette: condividi la finestra con OBS e la chat muove un unico grande robot scrivendo comandi.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://mattemn97.itch.io/stream-command-final" rel="noopener">Provalo su itch.io</a>
+      <a class="btn ghost" href="https://mattemn97.itch.io/stream-command-final/devlog" rel="noopener">Devlog</a>
+    </div>
+
+    <section class="shots" aria-label="Immagini del gioco">
+      <img src="img/storia-voto.jpg" alt="La chat vota come proseguire la storia" loading="lazy">
+      <img src="img/corsa.jpg" alt="Minigioco Corsa dei Robot" loading="lazy">
+      <img src="img/labirinto-incroci.jpg" alt="Minigioco del labirinto a incroci" loading="lazy">
+    </section>
+
+    <h2>Cosa c'è dentro</h2>
+    <ul class="feat">
+      <li><strong>Un'avventura sola:</strong> ogni due minigiochi una scena di storia, e la scelta della chat decide il prossimo gioco.</li>
+      <li><strong>18 minigiochi</strong> in tre modi: a raffica, a voto, oppure con il capitano che vede la soluzione.</li>
+      <li><strong>Pensato per il ritardo della diretta:</strong> ogni decisione dura abbastanza anche per chi guarda con 30 secondi di ritardo.</li>
+      <li><strong>Musica e suoni generati dal gioco,</strong> senza problemi di copyright in live.</li>
+      <li><strong>Italiano e inglese,</strong> comandi di chat compresi. Funziona con Twitch o con spettatori finti per provarlo da soli.</li>
+    </ul>
+
+    <h2>A che punto è</h2>
+    <p class="status">Versione attuale 1.1.0, scaricabile su itch.io. Sto lavorando alla versione completa per Steam.</p>
+  </main>
+  <footer>Stream Command è un progetto di <a href="/">Matteo Filippini</a>.</footer>
+</body>
+</html>
