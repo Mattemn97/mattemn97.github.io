@@ -358,7 +358,12 @@
     if (r.archived) badges += '<span class="badge">archiviato</span>';
     if (!r.url) badges += '<span class="badge" title="Il codice non è pubblico">codice privato</span>';
     var main = r.url || r.site;
-    var topics = r.topics.slice(0, 6).map(function (t) {
+    // GitHub restituisce i topic in ordine alfabetico: mostra prima quelli specifici
+    // e in coda quelli generici (lingua dell'interfaccia, linguaggio già indicato sotto)
+    var generic = ['italiano', 'italia', 'italy', 'javascript', 'typescript', 'python', 'kotlin', 'cpp', 'html-css', 'batch', 'powershell'];
+    var topics = r.topics.slice().sort(function (a, b) {
+      return (generic.indexOf(a) >= 0) - (generic.indexOf(b) >= 0);
+    }).slice(0, 6).map(function (t) {
       return '<span data-topic="' + esc(t) + '" title="Filtra per ' + esc(t) + '">#' + esc(t) + '</span>';
     }).join('');
     var meta = [];
